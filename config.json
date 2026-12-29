@@ -1,0 +1,11 @@
+{
+    "session_gap": 21600,
+    "merge_gap": 120,
+    "context": 10,
+    "seed": 0,
+    "split": {
+        "train": 0.8,
+        "val": 0.1,
+        "test": 0.1
+    }
+}

@@ -1,0 +1,37 @@
+{
+    "total_messages": 0,
+    "service": 0,
+    "my": 0,
+    "other": 0,
+    "empty": 0,
+    "forwarded": 0,
+    "filtered": 0,
+    "merged": 0,
+    "total_sessions": 0,
+    "processed": 0,
+    "found": 0,
+    "missing": 0,
+    "errors": 0,
+    "leaked": 0,
+    "cross": 0,
+    "edit": 0,
+    "self_reply": 0,
+
+    "categories": {
+        "family": {
+            "chats": 0,
+            "sessions": 0,
+            "messages": 0
+        },
+        "friends": {
+            "chats": 0,
+            "sessions": 0,
+            "messages": 0
+        },
+        "default": {
+            "chats": 0,
+            "sessions": 0,
+            "messages": 0
+        }
+    }
+}
